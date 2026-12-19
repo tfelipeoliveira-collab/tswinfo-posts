@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1080 700" font-family="Poppins">
+<defs><linearGradient id="s" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#FFFFFF"/><stop offset="1" stop-color="#DDE0FA"/></linearGradient>
+<linearGradient id="r" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#F45B52"/><stop offset="1" stop-color="#D8352C"/></linearGradient></defs>
+<circle cx="775" cy="330" r="300" fill="#97CF33"/>
+<!-- interior da caixa -->
+<path d="M585 395 L965 395 L940 430 L610 430 Z" fill="#8E1F19" stroke="#1E203C" stroke-width="7" stroke-linejoin="round"/>
+<!-- celular saindo -->
+<g transform="rotate(-6 775 300)">
+<rect x="680" y="70" width="200" height="380" rx="34" fill="#1E203C"/>
+<rect x="694" y="84" width="172" height="352" rx="24" fill="url(#s)"/>
+<rect x="750" y="94" width="60" height="16" rx="8" fill="#1E203C"/>
+<g stroke="#1E203C" stroke-width="9" stroke-linecap="round" fill="none"><path d="M722 178 L756 186"/><path d="M806 170 Q826 150 848 166"/><path d="M762 262 Q780 252 798 262"/></g>
+<circle cx="742" cy="214" r="17" fill="#1E203C"/><circle cx="826" cy="212" r="21" fill="#1E203C"/><circle cx="736" cy="208" r="6" fill="#fff"/><circle cx="819" cy="205" r="7" fill="#fff"/>
+<text x="780" y="350" font-size="70" font-weight="700" text-anchor="middle" fill="#3B3E9B">?</text>
+</g>
+<!-- caixa frente -->
+<rect x="580" y="420" width="390" height="250" rx="14" fill="url(#r)" stroke="#1E203C" stroke-width="7"/>
+<rect x="745" y="420" width="60" height="250" fill="#FFD43B" stroke="#1E203C" stroke-width="6"/>
+<rect x="580" y="510" width="390" height="46" fill="#FFD43B" stroke="#1E203C" stroke-width="6"/>
+<rect x="580" y="420" width="390" height="250" rx="14" fill="none" stroke="#1E203C" stroke-width="7"/>
+<!-- tampa voando -->
+<g transform="translate(-40 10) rotate(24 975 150)">
+<rect x="880" y="125" width="200" height="60" rx="10" fill="url(#r)" stroke="#1E203C" stroke-width="7"/>
+<rect x="955" y="125" width="50" height="60" fill="#FFD43B" stroke="#1E203C" stroke-width="6"/>
+<path d="M980 125 C940 70 900 80 925 118 Z" fill="#FFD43B" stroke="#1E203C" stroke-width="6" stroke-linejoin="round"/>
+<path d="M980 125 C1020 70 1060 80 1035 118 Z" fill="#FFD43B" stroke="#1E203C" stroke-width="6" stroke-linejoin="round"/>
+</g>
+<!-- lupa -->
+<g>
+<path d="M580 320 L512 420" stroke="#1E203C" stroke-width="30" stroke-linecap="round"/>
+<path d="M580 320 L512 420" stroke="#3B3E9B" stroke-width="18" stroke-linecap="round"/>
+<circle cx="625" cy="255" r="78" fill="#DFF3FF" fill-opacity=".55" stroke="#1E203C" stroke-width="16"/>
+<circle cx="625" cy="255" r="78" fill="none" stroke="#B9BDD6" stroke-width="6"/>
+<path d="M585 225 Q600 200 628 196" stroke="#fff" stroke-width="10" stroke-linecap="round" fill="none"/>
+</g>
+<!-- brilhos -->
+<g fill="#FFD43B" stroke="#1E203C" stroke-width="5" stroke-linejoin="round">
+<path d="M930 290 l10 -26 l10 26 l26 10 l-26 10 l-10 26 l-10 -26 l-26 -10z"/>
+<path d="M560 90 l8 -20 l8 20 l20 8 l-20 8 l-8 20 l-8 -20 l-20 -8z"/>
+</g>
+</svg>
