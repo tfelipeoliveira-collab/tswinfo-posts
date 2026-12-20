@@ -1,52 +1,53 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1080 700" font-family="Poppins">
 <defs><linearGradient id="s" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#FFFFFF"/><stop offset="1" stop-color="#DDE0FA"/></linearGradient>
-<linearGradient id="m" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#C9CCE0"/><stop offset="1" stop-color="#9DA1BF"/></linearGradient>
-<linearGradient id="o" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#FFA94D"/><stop offset="1" stop-color="#F0782B"/></linearGradient></defs>
-<circle cx="790" cy="340" r="300" fill="#97CF33"/>
-<!-- nuvem com seta -->
-<g stroke="#1E203C" stroke-width="7" stroke-linejoin="round">
-<path d="M880 175 a45 45 0 0 1 8 -89 a60 60 0 0 1 112 -10 a46 46 0 0 1 40 99 Z" fill="#fff"/>
+<linearGradient id="b" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#F7C99A"/><stop offset="1" stop-color="#E9A86E"/></linearGradient></defs>
+<circle cx="780" cy="340" r="300" fill="#97CF33"/>
+<!-- linhas de impacto -->
+<g stroke="#fff" stroke-width="9" stroke-linecap="round">
+<path d="M540 140 L585 175"/><path d="M515 205 L570 215"/><path d="M1010 120 L965 160"/><path d="M1035 200 L985 215"/>
 </g>
-<path d="M960 155 V95 M935 118 L960 92 L985 118" stroke="#3B3E9B" stroke-width="12" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
-<!-- linhas pontilhadas notebook -> nuvem -->
-<path d="M900 230 Q930 205 945 185" stroke="#fff" stroke-width="7" stroke-dasharray="4 14" stroke-linecap="round" fill="none"/>
-<!-- notebook tela -->
-<rect x="560" y="150" width="400" height="280" rx="22" fill="#1E203C"/>
-<rect x="578" y="168" width="364" height="244" rx="12" fill="url(#s)"/>
-<!-- rosto feliz piscando -->
-<g stroke="#1E203C" stroke-width="10" stroke-linecap="round" fill="none">
-<path d="M672 232 Q690 214 708 232"/>
-<path d="M800 228 L842 228"/>
-<path d="M700 280 Q760 330 820 280"/>
+<g transform="rotate(8 780 340)">
+<!-- celular -->
+<rect x="640" y="50" width="280" height="560" rx="44" fill="#1E203C"/>
+<rect x="658" y="68" width="244" height="524" rx="32" fill="url(#s)"/>
+<rect x="740" y="80" width="80" height="22" rx="11" fill="#1E203C"/>
+<!-- trincas -->
+<g stroke="#1E203C" stroke-width="5" stroke-linecap="round" stroke-linejoin="round" fill="none">
+<path d="M845 150 L812 190 L826 232 L790 268"/>
+<path d="M845 150 L880 128 L902 118"/>
+<path d="M845 150 L872 196 L902 204"/>
+<path d="M845 150 L838 102 L828 68"/>
+<path d="M812 190 L760 172 L700 182"/>
+<path d="M826 232 L880 262 L902 300"/>
+<path d="M790 268 L740 300 L690 296 L658 320"/>
+<path d="M790 268 L796 330"/>
+<path d="M760 172 L742 130"/>
 </g>
-<circle cx="680" cy="290" r="13" fill="#FF9AA2" opacity=".8"/><circle cx="842" cy="290" r="13" fill="#FF9AA2" opacity=".8"/>
-<!-- barra de progresso -->
-<rect x="620" y="350" width="280" height="34" rx="17" fill="#fff" stroke="#1E203C" stroke-width="6"/>
-<rect x="626" y="356" width="268" height="22" rx="11" fill="#97CF33"/>
-<text x="760" y="374" font-size="20" font-weight="700" text-anchor="middle" fill="#1E203C">BACKUP 100%</text>
-<!-- base -->
-<path d="M515 430 H1005 L1035 470 Q1035 482 1022 482 H498 Q485 482 485 470 Z" fill="url(#m)" stroke="#1E203C" stroke-width="7" stroke-linejoin="round"/>
-<rect x="715" y="438" width="90" height="12" rx="6" fill="#7D82A8"/>
-<!-- cabo até o HD -->
-<path d="M985 470 C1010 520 980 560 940 560" stroke="#1E203C" stroke-width="9" fill="none" stroke-linecap="round"/>
-<!-- HD externo -->
-<g transform="rotate(-8 880 580)">
-<rect x="815" y="525" width="130" height="95" rx="16" fill="#3B3E9B" stroke="#1E203C" stroke-width="7"/>
-<circle cx="920" cy="550" r="7" fill="#97CF33"/>
-<rect x="835" y="590" width="60" height="9" rx="4.5" fill="#6C70D6"/>
+<!-- rosto: careta assustada -->
+<circle cx="725" cy="360" r="26" fill="#1E203C"/><circle cx="845" cy="360" r="26" fill="#1E203C"/>
+<circle cx="717" cy="351" r="9" fill="#fff"/><circle cx="837" cy="351" r="9" fill="#fff"/>
+<g stroke="#1E203C" stroke-width="9" stroke-linecap="round" fill="none"><path d="M694 312 L744 322"/><path d="M876 312 L826 322"/></g>
+<rect x="720" y="430" width="130" height="56" rx="20" fill="#fff" stroke="#1E203C" stroke-width="9"/>
+<path d="M720 458 H850 M752 432 V484 M785 432 V484 M818 432 V484" stroke="#1E203C" stroke-width="5"/>
+<!-- curativo -->
+<g transform="rotate(-35 840 190)">
+<rect x="770" y="164" width="140" height="52" rx="26" fill="url(#b)" stroke="#1E203C" stroke-width="6"/>
+<rect x="815" y="170" width="50" height="40" rx="8" fill="#F4DCC0" stroke="#C8895A" stroke-width="3"/>
+<g fill="#C8895A"><circle cx="790" cy="182" r="3.5"/><circle cx="790" cy="198" r="3.5"/><circle cx="890" cy="182" r="3.5"/><circle cx="890" cy="198" r="3.5"/></g>
 </g>
-<!-- mala de viagem -->
-<g>
-<path d="M600 520 V490 Q600 478 612 478 H668 Q680 478 680 490 V520" stroke="#1E203C" stroke-width="10" fill="none"/>
-<rect x="545" y="515" width="190" height="150" rx="20" fill="url(#o)" stroke="#1E203C" stroke-width="7"/>
-<rect x="585" y="515" width="18" height="150" fill="#C85A1E"/><rect x="677" y="515" width="18" height="150" fill="#C85A1E"/>
-<rect x="545" y="515" width="190" height="150" rx="20" fill="none" stroke="#1E203C" stroke-width="7"/>
-<circle cx="640" cy="590" r="22" fill="#FFD43B" stroke="#1E203C" stroke-width="5"/>
-<path d="M630 590 L640 580 L650 590 M640 580 V602" stroke="#1E203C" stroke-width="4" fill="none" stroke-linecap="round"/>
+<!-- gota de suor -->
+<path d="M905 300 Q930 335 918 352 Q900 364 890 344 Q888 326 905 300 Z" fill="#7FD3FF" stroke="#1E203C" stroke-width="5"/>
+</g>
+<!-- cacos de vidro -->
+<g fill="#E8F6FF" stroke="#1E203C" stroke-width="5" stroke-linejoin="round">
+<path d="M560 470 L600 455 L585 495 Z"/>
+<path d="M990 470 L1030 488 L995 512 Z"/>
+<path d="M535 560 L560 540 L572 575 Z"/>
+<path d="M1000 590 L1022 570 L1036 604 Z"/>
 </g>
 <!-- brilhos -->
 <g fill="#FFD43B" stroke="#1E203C" stroke-width="5" stroke-linejoin="round">
-<path d="M520 230 l10 -26 l10 26 l26 10 l-26 10 l-10 26 l-10 -26 l-26 -10z"/>
-<path d="M1000 330 l8 -20 l8 20 l20 8 l-20 8 l-8 20 l-8 -20 l-20 -8z"/>
+<path d="M545 330 l10 -26 l10 26 l26 10 l-26 10 l-10 26 l-10 -26 l-26 -10z"/>
+<path d="M1010 330 l8 -20 l8 20 l20 8 l-20 8 l-8 20 l-8 -20 l-20 -8z"/>
 </g>
 </svg>
