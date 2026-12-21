@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1080 700" font-family="Poppins">
+<defs>
+<linearGradient id="scr" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#FFE3D6"/><stop offset="1" stop-color="#FF8A66"/></linearGradient>
+<linearGradient id="base" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#E6E8F2"/><stop offset="1" stop-color="#B9BDD6"/></linearGradient>
+</defs>
+<circle cx="740" cy="340" r="290" fill="#97CF33"/>
+<!-- sol -->
+<g transform="translate(540 70)">
+<g stroke="#FFC93C" stroke-width="10" stroke-linecap="round">
+<path d="M0 -72 V-58"/><path d="M0 58 V72"/><path d="M-72 0 H-58"/><path d="M58 0 H72"/>
+<path d="M-51 -51 L-41 -41"/><path d="M41 41 L51 51"/><path d="M51 -51 L41 -41"/><path d="M-41 41 L-51 51"/></g>
+<circle r="44" fill="#FFC93C" stroke="#1E203C" stroke-width="6"/>
+<path d="M-20 -4 h12 M8 -4 h12" stroke="#1E203C" stroke-width="6" stroke-linecap="round"/>
+<path d="M-16 14 q16 14 32 0" stroke="#1E203C" stroke-width="6" fill="none" stroke-linecap="round"/>
+</g>
+<!-- vapor -->
+<g stroke="#FFFFFF" stroke-width="11" fill="none" stroke-linecap="round" opacity=".9">
+<path d="M650 100 q-20 -20 0 -40 q20 -20 0 -40"/>
+<path d="M740 90 q-20 -20 0 -40 q20 -20 0 -40"/>
+<path d="M830 100 q-20 -20 0 -40 q20 -20 0 -40"/>
+</g>
+<!-- tela -->
+<rect x="525" y="120" width="430" height="285" rx="28" fill="#1E203C"/>
+<rect x="545" y="140" width="390" height="245" rx="14" fill="url(#scr)"/>
+<!-- olhos apertados > < -->
+<g stroke="#1E203C" stroke-width="11" fill="none" stroke-linecap="round" stroke-linejoin="round">
+<path d="M625 215 L665 238 L625 260"/><path d="M855 215 L815 238 L855 260"/>
+</g>
+<ellipse cx="615" cy="292" rx="24" ry="12" fill="#F0483E" opacity=".6"/><ellipse cx="865" cy="292" rx="24" ry="12" fill="#F0483E" opacity=".6"/>
+<!-- boca ofegante com língua -->
+<path d="M690 290 q50 -14 100 0 q-6 58 -50 58 q-44 0 -50 -58z" fill="#1E203C"/>
+<path d="M712 318 q28 -6 56 0 q4 44 -28 50 q-32 -6 -28 -50z" fill="#F0483E" stroke="#1E203C" stroke-width="5"/>
+<path d="M740 322 v28" stroke="#B8322B" stroke-width="4" stroke-linecap="round"/>
+<!-- gotas de suor -->
+<path d="M585 160 q22 32 0 44 q-22 -12 0 -44" fill="#4DA9F5" stroke="#1E203C" stroke-width="4"/>
+<path d="M895 165 q22 32 0 44 q-22 -12 0 -44" fill="#4DA9F5" stroke="#1E203C" stroke-width="4"/>
+<path d="M905 240 q16 24 0 33 q-16 -9 0 -33" fill="#4DA9F5" stroke="#1E203C" stroke-width="4"/>
+<!-- base -->
+<path d="M510 410 H970 L1015 520 Q1015 545 990 545 H490 Q465 545 465 520 Z" fill="url(#base)" stroke="#1E203C" stroke-width="7" stroke-linejoin="round"/>
+<rect x="690" y="495" width="100" height="26" rx="8" fill="#D2D5E8" stroke="#1E203C" stroke-width="4"/>
+<g fill="#1E203C" opacity=".85">
+<rect x="530" y="425" width="420" height="20" rx="6"/><rect x="520" y="453" width="440" height="20" rx="6"/>
+</g>
+<!-- termômetro -->
+<rect x="1000" y="150" width="46" height="250" rx="23" fill="#fff" stroke="#1E203C" stroke-width="7"/>
+<rect x="1013" y="180" width="20" height="215" rx="10" fill="#F0483E"/>
+<circle cx="1023" cy="420" r="40" fill="#F0483E" stroke="#1E203C" stroke-width="7"/>
+<circle cx="1010" cy="408" r="9" fill="#fff" opacity=".7"/>
+<g stroke="#1E203C" stroke-width="5" stroke-linecap="round"><path d="M1046 200 h-14"/><path d="M1046 250 h-14"/><path d="M1046 300 h-14"/></g>
+<!-- poeira -->
+<g fill="#8A8DA8"><circle cx="500" cy="585" r="14"/><circle cx="530" cy="612" r="10"/><circle cx="562" cy="592" r="8"/><circle cx="985" cy="590" r="12"/><circle cx="958" cy="614" r="8"/></g>
+</svg>
