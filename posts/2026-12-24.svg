@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1080 700" font-family="Poppins">
+<defs><linearGradient id="s" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#FFFFFF"/><stop offset="1" stop-color="#DDE0FA"/></linearGradient></defs>
+<g transform="translate(70 40) scale(0.91)">
+<circle cx="790" cy="320" r="285" fill="#97CF33"/>
+<!-- notebook -->
+<g transform="rotate(-4 780 300)">
+<rect x="565" y="120" width="440" height="300" rx="26" fill="#1E203C"/>
+<rect x="583" y="138" width="404" height="262" rx="14" fill="url(#s)"/>
+<!-- rosto sonolento -->
+<g stroke="#1E203C" stroke-width="10" stroke-linecap="round" fill="none">
+<path d="M680 240 Q705 258 730 240"/><path d="M840 240 Q865 258 890 240"/>
+<path d="M672 214 L732 222"/><path d="M898 214 L838 222"/></g>
+<ellipse cx="785" cy="300" rx="22" ry="26" fill="#1E203C"/><ellipse cx="785" cy="308" rx="12" ry="12" fill="#F0483E"/>
+<!-- barra de carregando -->
+<rect x="665" y="348" width="240" height="26" rx="13" fill="#fff" stroke="#1E203C" stroke-width="5"/>
+<rect x="670" y="353" width="34" height="16" rx="8" fill="#F0483E"/>
+<text x="925" y="372" font-size="26" font-weight="700" fill="#1E203C">3%</text>
+<!-- base -->
+<path d="M520 420 H1050 L1078 468 Q1078 482 1062 482 H508 Q492 482 492 468 Z" fill="#B9BDD6" stroke="#1E203C" stroke-width="6" stroke-linejoin="round"/>
+<rect x="730" y="420" width="110" height="16" rx="8" fill="#8E93B8"/>
+<!-- gorro de Natal -->
+<g transform="rotate(-12 640 130)" stroke="#1E203C" stroke-width="6" stroke-linejoin="round">
+<path d="M560 128 Q600 50 715 30 Q700 80 740 128 Z" fill="#E53935"/>
+<rect x="540" y="112" width="220" height="42" rx="21" fill="#fff"/>
+<circle cx="716" cy="28" r="24" fill="#fff"/></g>
+</g>
+<!-- zzz -->
+<g font-weight="800" fill="#fff" stroke="#1E203C" stroke-width="4" paint-order="stroke"><text x="975" y="110" font-size="52">Z</text><text x="1015" y="66" font-size="38">z</text><text x="1045" y="32" font-size="28">z</text></g>
+<!-- SSD de presente -->
+<g transform="rotate(-10 820 590)">
+<rect x="650" y="548" width="340" height="86" rx="12" fill="#2C2F80" stroke="#1E203C" stroke-width="6"/>
+<g fill="#FFD43B" stroke="#1E203C" stroke-width="2"><rect x="958" y="560" width="10" height="62"/><rect x="972" y="560" width="10" height="62" fill="#E8B923"/></g>
+<rect x="680" y="568" width="70" height="46" rx="6" fill="#1E203C"/>
+<text x="870" y="606" font-size="34" font-weight="800" fill="#fff" text-anchor="middle">SSD</text>
+<rect x="755" y="540" width="26" height="102" fill="#E53935" stroke="#1E203C" stroke-width="4"/>
+<path d="M768 542 q-58 -50 -66 -8 q-4 30 66 8 q58 -50 66 -8 q4 30 -66 8z" fill="#E53935" stroke="#1E203C" stroke-width="5" stroke-linejoin="round"/>
+<circle cx="768" cy="540" r="10" fill="#B71C1C" stroke="#1E203C" stroke-width="4"/></g>
+<!-- brilhos -->
+<g fill="#FFD43B" stroke="#1E203C" stroke-width="4" stroke-linejoin="round">
+<path d="M600 560 l10 -26 l10 26 l26 10 l-26 10 l-10 26 l-10 -26 l-26 -10z"/>
+<path d="M1030 520 l7 -18 l7 18 l18 7 l-18 7 l-7 18 l-7 -18 l-18 -7z"/></g>
+</g>
+</svg>
