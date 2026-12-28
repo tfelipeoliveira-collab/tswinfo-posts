@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1080 700" font-family="Poppins">
+<defs>
+<linearGradient id="bk" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#E9EBFB"/><stop offset="1" stop-color="#BFC4EC"/></linearGradient>
+<radialGradient id="ln" cx="0.4" cy="0.35" r="0.7"><stop offset="0" stop-color="#5A5F9E"/><stop offset="0.6" stop-color="#262A55"/><stop offset="1" stop-color="#14162E"/></radialGradient>
+<filter id="bl"><feGaussianBlur stdDeviation="7"/></filter>
+</defs>
+<circle cx="770" cy="330" r="300" fill="#97CF33"/>
+<!-- fogos -->
+<g stroke-linecap="round" stroke-width="9" fill="none">
+<g stroke="#FFD43B" transform="translate(560 95)"><path d="M0 -34V-62M0 34V62M-34 0H-62M34 0H62M-24 -24L-44 -44M24 24L44 44M24 -24L44 -44M-24 24L-44 44"/></g>
+<g stroke="#fff" transform="translate(1010 150)"><path d="M0 -24V-46M0 24V46M-24 0H-46M24 0H46M-17 -17L-32 -32M17 17L32 32M17 -17L32 -32M-17 17L-32 32"/></g>
+<g stroke="#F0483E" transform="translate(1000 560)" stroke-width="7"><path d="M0 -18V-36M0 18V36M-18 0H-36M18 0H36M-13 -13L-25 -25M13 13L25 25M13 -13L25 -25M-13 13L-25 25"/></g>
+</g>
+<!-- celular de costas -->
+<g transform="rotate(-8 770 360)">
+<rect x="615" y="60" width="320" height="580" rx="54" fill="#1E203C"/>
+<rect x="631" y="76" width="288" height="548" rx="42" fill="url(#bk)"/>
+<!-- módulo da câmera -->
+<rect x="652" y="98" width="200" height="200" rx="46" fill="#D2D6F3" stroke="#1E203C" stroke-width="7"/>
+<circle cx="707" cy="153" r="40" fill="url(#ln)" stroke="#1E203C" stroke-width="7"/>
+<circle cx="707" cy="243" r="40" fill="url(#ln)" stroke="#1E203C" stroke-width="7"/>
+<circle cx="797" cy="198" r="40" fill="url(#ln)" stroke="#1E203C" stroke-width="7"/>
+<circle cx="695" cy="141" r="9" fill="#fff" opacity=".8"/><circle cx="695" cy="231" r="9" fill="#fff" opacity=".8"/>
+<!-- lente trincada -->
+<g stroke="#fff" stroke-width="4" fill="none" stroke-linecap="round"><path d="M797 198 L772 170 M797 198 L826 180 M797 198 L812 234 M797 198 L770 214 M782 181 L790 162"/></g>
+<circle cx="818" cy="130" r="10" fill="#FFD43B" stroke="#1E203C" stroke-width="5"/>
+<!-- carinha -->
+<g stroke="#1E203C" stroke-width="10" stroke-linecap="round" fill="none"><path d="M700 398 L736 380"/><path d="M850 398 L814 380"/><path d="M728 520 Q775 478 822 520"/></g>
+<circle cx="722" cy="432" r="18" fill="#1E203C"/><circle cx="828" cy="432" r="18" fill="#1E203C"/><circle cx="728" cy="426" r="6" fill="#fff"/><circle cx="834" cy="426" r="6" fill="#fff"/>
+<path d="M858 462 q24 34 0 46 q-24 -12 0 -46" fill="#4DA9F5"/>
+</g>
+<!-- foto borrada -->
+<g transform="rotate(10 540 540)">
+<rect x="465" y="455" width="170" height="190" rx="12" fill="#fff" stroke="#1E203C" stroke-width="6"/>
+<rect x="482" y="472" width="136" height="118" rx="6" fill="#2C2F80"/>
+<g filter="url(#bl)"><circle cx="520" cy="515" r="16" fill="#FFD43B"/><circle cx="580" cy="540" r="20" fill="#F0483E"/><circle cx="545" cy="570" r="12" fill="#fff"/></g>
+<text x="550" y="626" font-size="26" font-weight="700" text-anchor="middle" fill="#F0483E">borrou!</text>
+</g>
+</svg>
