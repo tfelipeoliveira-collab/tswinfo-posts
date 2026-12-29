@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1080 700" font-family="Poppins">
+<defs>
+<linearGradient id="tl" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#FFFFFF"/><stop offset="1" stop-color="#DDE0FA"/></linearGradient>
+<linearGradient id="mt" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#F1F2F8"/><stop offset="1" stop-color="#A9AECB"/></linearGradient>
+</defs>
+<circle cx="790" cy="290" r="270" fill="#97CF33"/>
+<!-- fogos -->
+<g stroke="#FFD43B" stroke-width="7" stroke-linecap="round"><path d="M560 40 v-30"/><path d="M560 70 v30"/><path d="M530 55 h-30"/><path d="M590 55 h30"/><path d="M540 35 l-18 -18"/><path d="M580 75 l18 18"/><path d="M580 35 l18 -18"/><path d="M540 75 l-18 18"/></g>
+<g fill="#FFD43B" stroke="#1E203C" stroke-width="5" stroke-linejoin="round"><path d="M1030 60 l10 24 l26 2 l-20 17 l7 25 l-23 -14 l-22 14 l7 -25 l-20 -17 l26 -2z"/></g>
+<circle cx="1000" cy="170" r="9" fill="#F0483E"/><circle cx="640" cy="20" r="8" fill="#4DA9F5"/><rect x="1045" y="210" width="16" height="16" rx="3" fill="#fff" transform="rotate(30 1053 218)"/>
+<!-- notebook -->
+<g transform="rotate(-4 790 260)">
+<rect x="575" y="95" width="440" height="300" rx="30" fill="#1E203C"/>
+<rect x="593" y="113" width="404" height="264" rx="18" fill="url(#tl)"/>
+<g stroke="#1E203C" stroke-width="11" stroke-linecap="round" fill="none"><path d="M690 205 q25 -32 50 0"/><path d="M850 205 q25 -32 50 0"/><path d="M738 250 q57 55 114 0"/></g>
+<circle cx="672" cy="250" r="16" fill="#FFB3B3"/><circle cx="918" cy="250" r="16" fill="#FFB3B3"/>
+<rect x="680" y="318" width="230" height="30" rx="15" fill="#fff" stroke="#1E203C" stroke-width="5"/>
+<rect x="686" y="324" width="218" height="18" rx="9" fill="#97CF33"/>
+<path d="M530 395 H1060 L1030 440 H560 Z" fill="url(#mt)" stroke="#1E203C" stroke-width="7" stroke-linejoin="round"/>
+<rect x="745" y="395" width="100" height="14" rx="6" fill="#8E93B5"/>
+</g>
+<!-- cabo -->
+<g fill="none" stroke-linecap="round"><path d="M1040 425 C1072 465 1066 520 1012 545" stroke="#1E203C" stroke-width="22"/><path d="M1040 425 C1072 465 1066 520 1012 545" stroke="#fff" stroke-width="12"/></g>
+<!-- arquivos voando -->
+<path d="M600 470 C620 560 720 620 800 590" fill="none" stroke="#fff" stroke-width="6" stroke-dasharray="4 18" stroke-linecap="round"/>
+<g transform="rotate(-14 610 500)"><path d="M580 485 h26 l8 10 h34 v48 h-68z" fill="#FFD43B" stroke="#1E203C" stroke-width="5" stroke-linejoin="round"/></g>
+<g transform="rotate(10 700 590)"><rect x="668" y="560" width="64" height="56" rx="6" fill="#fff" stroke="#1E203C" stroke-width="5"/><path d="M676 606 l18 -22 l12 13 l8 -8 l12 17z" fill="#4DA9F5"/><circle cx="716" cy="574" r="6" fill="#F0483E"/></g>
+<!-- HD externo -->
+<g transform="rotate(8 910 590)">
+<rect x="815" y="505" width="200" height="150" rx="26" fill="#3B3E9B" stroke="#1E203C" stroke-width="7"/>
+<rect x="835" y="522" width="160" height="10" rx="5" fill="#5C60D0"/>
+<circle cx="875" cy="580" r="10" fill="#fff"/><circle cx="955" cy="580" r="10" fill="#fff"/>
+<path d="M885 610 q30 24 60 0" fill="none" stroke="#fff" stroke-width="8" stroke-linecap="round"/>
+<circle cx="990" cy="635" r="6" fill="#97CF33"/>
+</g>
+<circle cx="1015" cy="505" r="34" fill="#97CF33" stroke="#1E203C" stroke-width="6"/>
+<path d="M998 506 l12 12 l22 -24" fill="none" stroke="#1E203C" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>
