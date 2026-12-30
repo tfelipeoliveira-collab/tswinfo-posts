@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1080 700" font-family="Poppins">
+<defs><linearGradient id="hs" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#FFE3B0"/><stop offset="1" stop-color="#FF9E6B"/></linearGradient></defs>
+<circle cx="780" cy="330" r="295" fill="#97CF33"/>
+<!-- sol -->
+<g stroke="#1E203C" stroke-width="5" stroke-linejoin="round">
+<g fill="#FFD43B"><path d="M560 -15 l12 36 l-24 0z"/><path d="M560 175 l12 -36 l-24 0z"/><path d="M465 80 l36 12 l0 -24z"/><path d="M655 80 l-36 12 l0 -24z"/>
+<path d="M493 13 l34 17 l-17 17z"/><path d="M627 147 l-34 -17 l17 -17z"/><path d="M627 13 l-17 34 l-17 -17z"/><path d="M493 147 l17 -34 l17 17z"/></g>
+<circle cx="560" cy="80" r="50" fill="#FFD43B"/></g>
+<g stroke="#1E203C" stroke-width="7" stroke-linecap="round" fill="none"><path d="M538 72 q10 -10 20 0"/><path d="M570 72 q10 -10 20 0"/><path d="M545 98 q15 12 30 0"/></g>
+<!-- ondas de calor -->
+<g fill="none" stroke="#FF6B3D" stroke-width="10" stroke-linecap="round">
+<path d="M720 40 q-18 -22 0 -44 q18 -22 0 -44" transform="translate(0 40)"/>
+<path d="M790 30 q-18 -22 0 -44 q18 -22 0 -44" transform="translate(0 40)"/>
+<path d="M860 40 q-18 -22 0 -44 q18 -22 0 -44" transform="translate(0 40)"/></g>
+<!-- celular -->
+<g transform="rotate(-7 785 360)">
+<rect x="640" y="95" width="290" height="530" rx="46" fill="#1E203C"/>
+<rect x="657" y="112" width="256" height="496" rx="32" fill="url(#hs)"/>
+<rect x="745" y="126" width="80" height="22" rx="11" fill="#1E203C"/>
+<!-- olhos espiral/tontos -->
+<g stroke="#1E203C" stroke-width="9" stroke-linecap="round" fill="none">
+<path d="M700 280 L740 312 M740 280 L700 312"/><path d="M830 280 L870 312 M870 280 L830 312"/>
+<path d="M694 252 L742 240"/><path d="M876 252 L828 240"/></g>
+<!-- boca ofegante com língua -->
+<path d="M730 360 Q785 340 840 360 Q840 430 785 432 Q730 430 730 360Z" fill="#1E203C"/>
+<path d="M758 405 Q785 380 812 405 Q812 452 785 455 Q758 452 758 405Z" fill="#F0483E" stroke="#1E203C" stroke-width="5"/>
+<path d="M785 400 L785 432" stroke="#B8302A" stroke-width="4" stroke-linecap="round"/>
+<!-- aviso de temperatura na tela -->
+<rect x="697" y="490" width="176" height="76" rx="20" fill="#fff" stroke="#1E203C" stroke-width="5"/>
+<path d="M735 505 L760 550 L710 550Z" fill="#FFD43B" stroke="#1E203C" stroke-width="5" stroke-linejoin="round"/>
+<rect x="732" y="517" width="6" height="18" rx="3" fill="#1E203C"/><circle cx="735" cy="542" r="3.5" fill="#1E203C"/>
+<text x="822" y="542" font-size="30" font-weight="700" text-anchor="middle" fill="#F0483E">45°</text>
+</g>
+<!-- gotas de suor -->
+<g fill="#4DA9F5" stroke="#1E203C" stroke-width="4">
+<path d="M622 230 q26 38 0 52 q-26 -14 0 -52"/><path d="M958 200 q24 34 0 48 q-24 -14 0 -48"/><path d="M970 330 q20 30 0 42 q-20 -12 0 -42"/><path d="M600 360 q20 30 0 42 q-20 -12 0 -42"/></g>
+<!-- termômetro -->
+<g transform="rotate(12 1010 420)">
+<rect x="988" y="250" width="44" height="270" rx="22" fill="#fff" stroke="#1E203C" stroke-width="6"/>
+<circle cx="1010" cy="545" r="38" fill="#F0483E" stroke="#1E203C" stroke-width="6"/>
+<rect x="1000" y="268" width="20" height="260" rx="10" fill="#F0483E"/>
+<g stroke="#1E203C" stroke-width="4" stroke-linecap="round"><path d="M1032 300 h-14"/><path d="M1032 350 h-14"/><path d="M1032 400 h-14"/><path d="M1032 450 h-14"/></g>
+</g>
+</svg>
