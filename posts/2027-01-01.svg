@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1080 700" font-family="Poppins">
+<defs>
+<linearGradient id="tl" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#FFFFFF"/><stop offset="1" stop-color="#DDE0FA"/></linearGradient>
+<linearGradient id="mt" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#F1F2F8"/><stop offset="1" stop-color="#A9AECB"/></linearGradient>
+</defs>
+<circle cx="790" cy="320" r="285" fill="#97CF33"/>
+<!-- base do notebook -->
+<path d="M520 450 H1040 L1068 500 Q1068 516 1052 516 H508 Q492 516 492 500 Z" fill="url(#mt)" stroke="#1E203C" stroke-width="6" stroke-linejoin="round"/>
+<path d="M560 462 H1000 L1010 478 H550Z" fill="#8E93B8"/>
+<rect x="730" y="488" width="100" height="14" rx="7" fill="#C6CAE0" stroke="#1E203C" stroke-width="3"/>
+<!-- dobradiça boa (esquerda) -->
+<rect x="560" y="436" width="60" height="22" rx="8" fill="#1E203C"/>
+<!-- tela torta, girada em torno da dobradiça esquerda -->
+<g transform="rotate(-9 590 446)">
+<rect x="560" y="95" width="470" height="352" rx="26" fill="#1E203C"/>
+<rect x="578" y="113" width="434" height="316" rx="14" fill="url(#tl)"/>
+<path d="M596 128 L650 128 L606 236 L596 236Z" fill="#fff" opacity="0.7"/>
+<!-- rosto -->
+<g stroke="#1E203C" stroke-width="10" stroke-linecap="round" fill="none">
+<path d="M675 205 L725 222"/><path d="M915 222 L865 205"/>
+<path d="M740 345 Q795 305 850 345"/></g>
+<circle cx="712" cy="262" r="26" fill="#fff" stroke="#1E203C" stroke-width="6"/><circle cx="878" cy="262" r="26" fill="#fff" stroke="#1E203C" stroke-width="6"/>
+<circle cx="718" cy="268" r="11" fill="#1E203C"/><circle cx="872" cy="268" r="11" fill="#1E203C"/>
+<path d="M940 250 q26 36 0 50 q-26 -14 0 -50" fill="#4DA9F5"/>
+</g>
+<!-- cabo flat esticado no vão -->
+<path d="M905 458 C880 440 935 425 915 398" fill="none" stroke="#1E203C" stroke-width="30" stroke-linecap="round"/>
+<path d="M905 458 C880 440 935 425 915 398" fill="none" stroke="#F4B678" stroke-width="19" stroke-linecap="round"/>
+<path d="M905 458 C880 440 935 425 915 398" fill="none" stroke="#C98A4B" stroke-width="3" stroke-dasharray="6 8"/>
+<!-- dobradiça quebrada: metade na base, metade pendurada na tela -->
+<g stroke="#1E203C" stroke-width="5" stroke-linejoin="round" fill="#B9BDD6">
+<path d="M960 452 v-20 l12 6 l8 -10 l10 8 l8 -6 v22z"/>
+<path d="M985 385 v22 l10 -8 l8 10 l10 -6 l8 8 v-30z"/>
+</g>
+<!-- parafuso voando -->
+<g transform="rotate(30 1040 270)"><rect x="1030" y="240" width="18" height="50" rx="4" fill="url(#mt)" stroke="#1E203C" stroke-width="5"/><rect x="1020" y="232" width="38" height="14" rx="5" fill="url(#mt)" stroke="#1E203C" stroke-width="5"/></g>
+<!-- estalos -->
+<g fill="#FFD43B" stroke="#1E203C" stroke-width="5" stroke-linejoin="round">
+<path d="M1040 420 l38 -20 l-8 24 l32 6 l-44 26 l8 -24z"/>
+<path d="M880 60 l8 18 18 8 -18 8 -8 18 -8 -18 -18 -8 18 -8z"/>
+</g>
+<!-- cartão de metas 2027 -->
+<g transform="rotate(-5 660 600)">
+<rect x="500" y="540" width="350" height="128" rx="18" fill="#fff" stroke="#1E203C" stroke-width="6"/>
+<text x="675" y="586" font-size="30" font-weight="700" text-anchor="middle" fill="#3B3E9B">METAS 2027</text>
+<rect x="522" y="610" width="32" height="32" rx="6" fill="#fff" stroke="#1E203C" stroke-width="5"/>
+<path d="M528 625 l9 10 l19 -26" fill="none" stroke="#97CF33" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="566" y="636" font-size="22" font-weight="600" fill="#1E203C">consertar dobradiça</text>
+</g>
+</svg>
